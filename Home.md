@@ -1,2 +1,2 @@
-Welcome to the nlpclassification wiki!
-# Hello it's a personal programe
+Welcome to the NaturalLanguageProcessing wiki!
+# Hello it's a personal program
